@@ -4,7 +4,7 @@
 
 |项目|收件信息|item|information|
 |:--|:--|:--|:--|
-|回函地址|北京市西城区裕民路18号北环中心10楼1107室|Return address|Room 1107, 10 / F, Beihuan Center, 18 Yumin Road, Xicheng District, Beijing|
+|回函地址|北京市西城区裕民路18号北环中心10楼1107室|Addressed|Room 1107, 10 / F, Beihuan Center, 18 Yumin Road, Xicheng District, Beijing|
 |联系人|罗敏|Contacts|Luo Min|
-|电话|15801539553|Telephone|15801539553|
+|电话|15801539553|TEL|15801539553|
 |邮编|100000|Zip|100000|
