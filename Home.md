@@ -16,3 +16,12 @@
 |联系人|罗敏|Contacts|Luo Min|
 |电话|15801539553|TEL|15801539553|
 |邮编|100000|Zip|100000|
+
+### 中兴华函证收件地址
+
+|项目|收件信息|item|information|
+|:--|:--|:--|:--|
+|回函地址|北京市西城区北礼士路甲98号1幢304室|Addressed|Room 304, Building 1, 98 North Road, Xicheng District, Beijing|
+|联系人|罗敏|Contacts|Luo Min|
+|电话|15801539553|TEL|15801539553|
+|邮编|100000|Zip|100000|
