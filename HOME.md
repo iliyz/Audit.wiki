@@ -21,7 +21,7 @@
 
 |项目|收件信息|item|information|
 |:--|:--|:--|:--|
-|回函地址|北京市西城区北礼士路甲98号1幢304室|Addressed|Room 304, Building 1, 98 North Road, Xicheng District, Beijing|
+|回函地址|北京市西城区阜外大街1号四川大厦东座15层1511室|Addressed|Room 304, Building 1, 98 North Road, Xicheng District, Beijing|
 |联系人|郭晓珊|Contacts|Guo Xiaoshan|
 |电话|15801539553|TEL|15801539553|
 |邮编|100000|Zip|100000|
